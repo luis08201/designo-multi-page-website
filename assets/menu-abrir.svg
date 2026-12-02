@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="20.0" viewBox="0 0 24.0 20.0" data-source-node="0:2075">
+  <g transform="matrix(1.0 0.0 0.0 1.0 0.0 0.0)" data-source-node="0:2076" fill="color(srgb 0.11277210712432861 0.10879557579755783 0.11868772655725479)" fill-opacity="1.0">
+    <path d="M 0.0 0.0 L 24.0 0.0 L 24.0 4.0 L 0.0 4.0 L 0.0 0.0 Z" data-blob="11" fill-rule="nonzero" />
+  </g>
+  <g transform="matrix(1.0 0.0 0.0 1.0 0.0 8.0)" data-source-node="0:2077" fill="color(srgb 0.11277210712432861 0.10879557579755783 0.11868772655725479)" fill-opacity="1.0">
+    <path d="M 0.0 0.0 L 24.0 0.0 L 24.0 4.0 L 0.0 4.0 L 0.0 0.0 Z" data-blob="11" fill-rule="nonzero" />
+  </g>
+  <g transform="matrix(1.0 0.0 0.0 1.0 0.0 16.0)" data-source-node="0:2078" fill="color(srgb 0.11277210712432861 0.10879557579755783 0.11868772655725479)" fill-opacity="1.0">
+    <path d="M 0.0 0.0 L 24.0 0.0 L 24.0 4.0 L 0.0 4.0 L 0.0 0.0 Z" data-blob="11" fill-rule="nonzero" />
+  </g>
+</svg>
