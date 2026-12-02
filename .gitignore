@@ -1,0 +1,8 @@
+referencia-local/
+*.fig
+*.zip
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
