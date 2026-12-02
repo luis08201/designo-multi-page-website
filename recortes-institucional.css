@@ -1,0 +1,41 @@
+/* Generated from visible image layers and mask bounds in the local .fig. */
+#story-intro .institutional-art { aspect-ratio: 375 / 320; }
+#story-intro .institutional-art img { width: 128.000000%; height: 100.000000%; left: -13.866667%; top: 0.000000%; }
+#story-talent .institutional-art { aspect-ratio: 375 / 320; }
+#story-talent .institutional-art img { width: 100.000000%; height: 175.625000%; left: 0.000000%; top: -75.625000%; }
+#story-real-deal .institutional-art { aspect-ratio: 375 / 320; }
+#story-real-deal .institutional-art img { width: 100.000000%; height: 175.625000%; left: 0.000000%; top: -55.000000%; }
+#canada .institutional-art { aspect-ratio: 375 / 320; }
+#canada .institutional-art img { width: 220.000000%; height: 195.000000%; left: -117.333333%; top: -5.312500%; }
+#australia .institutional-art { aspect-ratio: 375 / 320; }
+#australia .institutional-art img { width: 285.333333%; height: 252.812500%; left: -92.533333%; top: -29.687500%; }
+#united-kingdom .institutional-art { aspect-ratio: 375 / 320; }
+#united-kingdom .institutional-art img { width: 173.333333%; height: 153.750000%; left: -52.000000%; top: -19.687500%; }
+@media (680px <= width < 1024px) {
+  #story-intro .institutional-art { aspect-ratio: 689 / 320; }
+  #story-intro .institutional-art img { width: 104.499274%; height: 150.000000%; left: -3.047896%; top: -25.000000%; }
+  #story-talent .institutional-art { aspect-ratio: 689 / 320; }
+  #story-talent .institutional-art img { width: 100.145138%; height: 322.812500%; left: -0.145138%; top: -161.250000%; }
+  #story-real-deal .institutional-art { aspect-ratio: 689 / 320; }
+  #story-real-deal .institutional-art img { width: 100.000000%; height: 322.812500%; left: 0.000000%; top: -123.125000%; }
+  #canada .institutional-art { aspect-ratio: 689 / 326; }
+  #canada .institutional-art img { width: 119.738752%; height: 191.411043%; left: -19.738752%; top: 0.000000%; }
+  #australia .institutional-art { aspect-ratio: 689 / 326; }
+  #australia .institutional-art img { width: 155.297533%; height: 248.159509%; left: -13.352685%; top: -36.503067%; }
+  #united-kingdom .institutional-art { aspect-ratio: 689 / 326; }
+  #united-kingdom .institutional-art img { width: 100.145138%; height: 160.122699%; left: 0.000000%; top: -30.061350%; }
+}
+@media (width >= 1024px) {
+  #story-intro .institutional-art { aspect-ratio: 476 / 480; }
+  #story-intro .institutional-art img { width: 151.260504%; height: 100.000000%; left: -38.025210%; top: 0.000000%; }
+  #story-talent .institutional-art { aspect-ratio: 476 / 640; }
+  #story-talent .institutional-art img { width: 100.000000%; height: 111.406250%; left: 0.000000%; top: -11.406250%; }
+  #story-real-deal .institutional-art { aspect-ratio: 476 / 640; }
+  #story-real-deal .institutional-art img { width: 100.000000%; height: 111.562500%; left: 0.000000%; top: -11.562500%; }
+  #canada .institutional-art { aspect-ratio: 350 / 326; }
+  #canada .institutional-art img { width: 235.714286%; height: 191.411043%; left: -126.285714%; top: 0.000000%; }
+  #australia .institutional-art { aspect-ratio: 350 / 326; }
+  #australia .institutional-art img { width: 305.714286%; height: 248.159509%; left: -88.571429%; top: -36.503067%; }
+  #united-kingdom .institutional-art { aspect-ratio: 350 / 326; }
+  #united-kingdom .institutional-art img { width: 185.714286%; height: 150.920245%; left: -54.285714%; top: -25.460123%; }
+}

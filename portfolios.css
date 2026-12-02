@@ -1,0 +1,52 @@
+/* Portfolio-specific layout. Shared header, CTA, footer and tiles live in styles.css. */
+.portfolio { --gallery-gap: 96px; }
+.portfolio-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 24px;
+  min-height: 320px;
+  margin-inline: auto;
+  padding: 48px var(--gutter);
+  text-align: center;
+  color: var(--paper);
+  background: var(--coral);
+}
+.portfolio-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle closest-side at 50% 50%, transparent, rgb(54 10 6 / .18) 98%, transparent 100%) right top / 292px 292px;
+}
+.portfolio-hero h1 { font-size: 32px; line-height: 36px; }
+.portfolio-hero p { max-width: 405px; text-wrap: pretty; }
+.gallery { display: grid; gap: 32px; margin-block-start: var(--gallery-gap); }
+.gallery-card { display: grid; min-width: 0; border-radius: var(--radius); overflow: hidden; background: #fdf3f0; }
+.gallery-art { position: relative; overflow: hidden; width: 100%; }
+.gallery-art img { display: block; position: absolute; max-width: none; }
+.gallery-copy { display: grid; align-content: center; gap: 16px; min-height: 158px; padding: 24px; text-align: center; }
+.gallery-copy h3 { color: var(--coral); line-height: 26px; font-size: 20px; letter-spacing: .2em; overflow-wrap: anywhere; }
+.gallery-copy p { text-wrap: pretty; }
+.related { margin-block-start: var(--gallery-gap); }
+.return-row { margin-block-start: 24px; }
+.return-row a { display: inline-grid; align-items: center; min-height: 44px; color: var(--coral); text-underline-offset: 4px; }
+@media (min-width: 680px) {
+  .portfolio { --gallery-gap: 120px; }
+  .portfolio-hero { width: min(1110px, 100% - 2 * var(--gutter)); min-height: 252px; border-radius: var(--radius); }
+  .portfolio-hero h1 { font-size: 48px; line-height: 48px; }
+  .gallery-card { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .portfolio { --gallery-gap: 160px; }
+  .portfolio::after { content: none; }
+  .portfolio::before { top: 281px; }
+  .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; }
+  .gallery-card { grid-template-columns: minmax(0, 1fr); }
+  .related { grid-template-rows: auto; }
+  .related .project-web { grid-row: auto; }
+  .related .project { min-height: 308px; }
+}

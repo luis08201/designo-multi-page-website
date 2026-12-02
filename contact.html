@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" id="home" tabindex="-1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try the private, local-only Designo contact form.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; font-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Contact Us — Designo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="institucional.css">
+  <link rel="stylesheet" href="recortes-institucional.css">
+  <script src="menu.js" defer></script>
+  <script src="contacto.js" defer></script>
+</head>
+<body class="institutional page-contact">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" data-section="header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="Designo home (provisional wordmark)">
+        <picture><source media="(min-width: 1024px)" srcset="assets/palabra-desktop-sin-isotipo.svg"><img src="assets/palabra-mobile-sin-isotipo.svg" alt="" width="202" height="27"></picture>
+      </a>
+      <button type="button" id="menu-toggle" class="menu-toggle" hidden aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation">
+        <img class="menu-open" src="assets/menu-abrir.svg" alt="" width="24" height="20">
+        <img class="menu-close" src="assets/menu-cerrar.svg" alt="" width="20" height="20">
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="about.html">Our company</a><a href="locations.html">Locations</a><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-shade" hidden></div>
+  <main id="main" tabindex="-1">
+    <section class="wrap contact-panel" aria-labelledby="contact-title" data-section="contact-form">
+      <div class="contact-copy"><h1 id="contact-title">Contact Us</h1><p>Ready to take it to the next level? Let’s talk about your project or idea and find out how we can help your business grow. If you are looking for unique digital experiences that’s relatable to your users, drop us a line.</p>
+        <p id="contact-instructions">Local preview: use fictional details. All fields are required. Nothing is sent or stored by this page.</p></div>
+      <form id="contact-form" method="post" novalidate aria-labelledby="contact-title" aria-describedby="contact-instructions">
+        <noscript><p>This preview needs JavaScript to check your details locally. Submission is disabled.</p></noscript>
+        <p id="contact-confirmation" tabindex="-1" hidden><strong>Details checked.</strong> Nothing was sent or saved by this page.</p>
+        <div class="contact-field"><label for="form-name">Name</label><input type="text" id="form-name" name="name" required aria-describedby="form-name-error" autocomplete="name"><p class="field-error" id="form-name-error" hidden></p></div>
+        <div class="contact-field"><label for="form-email">Email Address</label><input type="email" id="form-email" name="email" required aria-describedby="form-email-error" autocomplete="email"><p class="field-error" id="form-email-error" hidden></p></div>
+        <div class="contact-field"><label for="form-phone">Phone</label><input type="tel" id="form-phone" name="phone" required aria-describedby="form-phone-error" autocomplete="tel"><p class="field-error" id="form-phone-error" hidden></p></div>
+        <div class="contact-field"><label for="form-message">Your Message</label><textarea id="form-message" name="message" required aria-describedby="form-message-error" rows="3"></textarea><p class="field-error" id="form-message-error" hidden></p></div>
+        <div class="contact-actions"><button type="submit" class="button" id="contact-submit" disabled>Submit</button></div>
+      </form>
+    </section>
+    <section class="wrap office-picker" aria-labelledby="office-picker-title" data-section="office-picker">
+      <h2 class="sr-only" id="office-picker-title">Our locations</h2>
+      <article><img src="assets/institucional/office-canada.svg" alt="" width="202" height="202" loading="lazy" decoding="async"><h3>Canada</h3><a class="button" href="locations.html#canada" aria-label="See Location: Canada">See Location</a></article>
+      <article><img src="assets/institucional/office-australia.svg" alt="" width="202" height="202" loading="lazy" decoding="async"><h3>Australia</h3><a class="button" href="locations.html#australia" aria-label="See Location: Australia">See Location</a></article>
+      <article><img src="assets/institucional/office-united-kingdom.svg" alt="" width="202" height="202" loading="lazy" decoding="async"><h3>United Kingdom</h3><a class="button" href="locations.html#united-kingdom" aria-label="See Location: United Kingdom">See Location</a></article>
+    </section>
+  </main>
+  <footer class="site-footer" data-section="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-row">
+        <a class="brand" href="index.html" aria-label="Designo home (provisional wordmark)"><img src="assets/palabra-pie-sin-isotipo.svg" alt="" width="202" height="27"></a>
+        <nav aria-label="Footer navigation"><a href="about.html">Our company</a><a href="locations.html">Locations</a><a href="contact.html" aria-current="page">Contact</a></nav>
+      </div>
+      <div class="footer-details">
+        <div id="footer-location" tabindex="-1">
+          <address><strong>Designo Central Office</strong><br>3886 Wellington Street<br>Toronto, Ontario M9C 3J5</address>
+        </div>
+        <div id="footer-contact" tabindex="-1">
+          <address><strong>Contact Us (Central Office)</strong><br>P : +1 253-863-8967<br>M : contact@designo.co</address>
+        </div>
+        <ul class="socials" aria-label="Social links (local simulations)">
+          <li><a href="#social" aria-label="Facebook (local preview)" class="facebook"><span></span></a></li>
+          <li><a href="#social" aria-label="YouTube (local preview)" class="youtube"><span></span></a></li>
+          <li><a href="#social" aria-label="Twitter (local preview)" class="twitter"><span></span></a></li>
+          <li><a href="#social" aria-label="Pinterest (local preview)" class="pinterest"><span></span></a></li>
+          <li><a href="#social" aria-label="Instagram (local preview)" class="instagram"><span></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <aside aria-label="Social links preview">
+    <section class="wrap destination" id="social" tabindex="-1" aria-labelledby="social-title"><h2 id="social-title">Social links</h2><p>Local preview: no social network is opened from this prototype.</p><a class="button" href="#footer-contact">Back to the footer</a></section>
+  </aside>
+</body>
+</html>

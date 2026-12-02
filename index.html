@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" id="home" tabindex="-1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Designo creates custom websites, apps and digital branding experiences. Work-in-progress portfolio implementation.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; font-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Designo — Custom design and digital branding</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" data-section="header">
+    <div class="wrap header-row">
+      <a class="brand" href="#home" aria-label="Designo home (provisional wordmark)">
+        <picture><source media="(min-width: 1024px)" srcset="assets/palabra-desktop-sin-isotipo.svg"><img src="assets/palabra-mobile-sin-isotipo.svg" alt="" width="202" height="27"></picture>
+      </a>
+      <button type="button" id="menu-toggle" class="menu-toggle" hidden aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation">
+        <img class="menu-open" src="assets/menu-abrir.svg" alt="" width="24" height="20">
+        <img class="menu-close" src="assets/menu-cerrar.svg" alt="" width="20" height="20">
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="about.html">Our company</a><a href="locations.html">Locations</a><a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-shade" hidden></div>
+  <main id="main" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="hero-heading" data-section="hero">
+      <div class="hero-copy">
+        <h1 id="hero-heading">Award-winning custom designs and digital branding solutions</h1>
+        <p>With over 10 years in the industry, we are experienced in creating fully responsive websites, <span class="mobile-copy">app design</span><span class="wide-copy">apps</span>, and engaging brand experiences. Find out more about our services.</p>
+        <a class="button" href="about.html">Learn more</a>
+      </div>
+      <div class="device" aria-hidden="true"><div class="screen">
+        <img src="assets/hero-screen.png" alt="" width="663" height="828">
+        <img src="assets/hero-screen-overlay.png" alt="" width="2520" height="1253">
+      </div></div>
+    </section>
+    <section id="projects" tabindex="-1" class="wrap projects" aria-labelledby="projects-title" data-section="categories">
+      <h2 id="projects-title" class="sr-only">Design categories</h2>
+      <a class="project project-web" href="web-design.html"><img src="assets/web-design.png" width="1000" height="1000" alt=""><span class="project-label"><span class="project-name">Web design</span><span class="project-action">View projects <span class="arrow" aria-hidden="true"></span></span></span></a>
+      <a class="project project-app" href="app-design.html"><img src="assets/app-design.png" width="1460" height="974" alt=""><span class="project-label"><span class="project-name">App design</span><span class="project-action">View projects <span class="arrow" aria-hidden="true"></span></span></span></a>
+      <a class="project project-graphic" href="graphic-design.html"><img src="assets/graphic-design.png" width="1099" height="1500" alt=""><span class="project-label"><span class="project-name">Graphic design</span><span class="project-action">View projects <span class="arrow" aria-hidden="true"></span></span></span></a>
+    </section>
+    <section id="values" class="wrap values" tabindex="-1" aria-labelledby="values-title" data-section="values">
+      <h2 id="values-title" class="sr-only">Our company values</h2>
+      <article class="value">
+        <img src="assets/passionate.svg" alt="" width="202" height="202">
+        <div><h3>Passionate</h3><p>Each project starts with an in-depth brand research to ensure we only create products that serve a purpose. We merge art, design, and technology into exciting new solutions.</p></div>
+      </article>
+      <article class="value">
+        <img src="assets/resourceful.svg" alt="" width="202" height="202">
+        <div><h3>Resourceful</h3><p>Everything that we do has a strategic purpose. We use an agile approach in all of our projects and value customer collaboration. It guarantees superior results that fulfill our clients’ needs.</p></div>
+      </article>
+      <article class="value">
+        <img src="assets/friendly.svg" alt="" width="202" height="202">
+        <div><h3>Friendly</h3><p>We are a group of enthusiastic folks who know how to put people first. Our success depends on our customers, and we strive to give them the best experience a company can provide.</p></div>
+      </article>
+    </section>
+    <section class="wrap cta" aria-labelledby="cta-title" data-section="cta">
+      <div><h2 id="cta-title">Let’s talk about your project</h2><p>Ready to take it to the next level? Contact us today and find out how our expertise can help your business grow.</p></div>
+      <a class="button" href="contact.html">Get in touch</a>
+    </section>
+  </main>
+  <footer class="site-footer" data-section="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-row">
+        <a class="brand" href="#home" aria-label="Designo home (provisional wordmark)"><img src="assets/palabra-pie-sin-isotipo.svg" alt="" width="202" height="27"></a>
+        <nav aria-label="Footer navigation"><a href="about.html">Our company</a><a href="locations.html">Locations</a><a href="contact.html">Contact</a></nav>
+      </div>
+      <div class="footer-details">
+        <div id="footer-location" tabindex="-1">
+          <address><strong>Designo Central Office</strong><br>3886 Wellington Street<br>Toronto, Ontario M9C 3J5</address>
+        </div>
+        <div id="footer-contact" tabindex="-1">
+          <address><strong>Contact Us (Central Office)</strong><br>P : +1 253-863-8967<br>M : contact@designo.co</address>
+        </div>
+        <ul class="socials" aria-label="Social links (local simulations)">
+          <li><a href="#social" aria-label="Facebook (local preview)" class="facebook"><span></span></a></li>
+          <li><a href="#social" aria-label="YouTube (local preview)" class="youtube"><span></span></a></li>
+          <li><a href="#social" aria-label="Twitter (local preview)" class="twitter"><span></span></a></li>
+          <li><a href="#social" aria-label="Pinterest (local preview)" class="pinterest"><span></span></a></li>
+          <li><a href="#social" aria-label="Instagram (local preview)" class="instagram"><span></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <aside aria-label="Social links preview">
+    <section class="wrap destination" id="social" tabindex="-1" aria-labelledby="social-title"><h2 id="social-title">Social links</h2><p>Local preview: no social network is opened from this prototype.</p><a class="button" href="#footer-contact">Back to the footer</a></section>
+  </aside>
+</body>
+</html>
